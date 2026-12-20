@@ -1,0 +1,123 @@
+{
+  "instance_id": "m5fef41",
+  "task_type": "bil_call",
+  "seed": "sample:L3:0",
+  "version": "5.0",
+  "level": 3,
+  "business_date": "2027-01-14",
+  "fund": "MO Example Fund I",
+  "calls": [
+    {
+      "agreement": "CSA-2385",
+      "counterparty": "CP-J Bank AG",
+      "status": "AGREED",
+      "our_amount": "1820000.00",
+      "their_amount": "1820000.00",
+      "causes": [
+        "NONE"
+      ],
+      "transfer_amount": "1820000.00",
+      "value_date": "2027-01-14"
+    },
+    {
+      "agreement": "CSA-4012",
+      "counterparty": "CP-M Securities LLC",
+      "status": "REJECTED",
+      "our_amount": "0.00",
+      "their_amount": "3790000.00",
+      "causes": [
+        "NONE"
+      ],
+      "transfer_amount": "0.00",
+      "value_date": null
+    },
+    {
+      "agreement": "CSA-4038",
+      "counterparty": "CP-E Banque SA",
+      "status": "PARTIAL",
+      "our_amount": "760000.00",
+      "their_amount": "2550000.00",
+      "causes": [
+        "PRICE_DIFFERENCE"
+      ],
+      "transfer_amount": "760000.00",
+      "value_date": "2027-01-15"
+    },
+    {
+      "agreement": "CSA-4572",
+      "counterparty": "CP-L Bank AG",
+      "status": "PARTIAL",
+      "our_amount": "270000.00",
+      "their_amount": "2358000.00",
+      "causes": [
+        "PRICE_DIFFERENCE",
+        "COLLATERAL_BALANCE"
+      ],
+      "transfer_amount": "270000.00",
+      "value_date": "2027-01-14"
+    },
+    {
+      "agreement": "CSA-5587",
+      "counterparty": "CP-R Bank plc",
+      "status": "PARTIAL",
+      "our_amount": "245000.00",
+      "their_amount": "1700000.00",
+      "causes": [
+        "ROUNDING",
+        "COLLATERAL_BALANCE"
+      ],
+      "transfer_amount": "245000.00",
+      "value_date": "2027-01-14"
+    },
+    {
+      "agreement": "CSA-6171",
+      "counterparty": "CP-B Bank AG",
+      "status": "DISPUTED",
+      "our_amount": "0.00",
+      "their_amount": "100000.00",
+      "causes": [
+        "MTA"
+      ],
+      "transfer_amount": "0.00",
+      "value_date": null
+    },
+    {
+      "agreement": "CSA-6371",
+      "counterparty": "CP-M Securities LLC",
+      "status": "PARTIAL",
+      "our_amount": "492000.00",
+      "their_amount": "3000000.00",
+      "causes": [
+        "ROUNDING",
+        "TRADE_POPULATION"
+      ],
+      "transfer_amount": "492000.00",
+      "value_date": "2027-01-15"
+    },
+    {
+      "agreement": "CSA-6658",
+      "counterparty": "CP-P Banque SA",
+      "status": "PARTIAL",
+      "our_amount": "650000.00",
+      "their_amount": "6300000.00",
+      "causes": [
+        "TRADE_POPULATION",
+        "COLLATERAL_BALANCE"
+      ],
+      "transfer_amount": "650000.00",
+      "value_date": "2027-01-15"
+    },
+    {
+      "agreement": "CSA-9811",
+      "counterparty": "CP-D Banque SA",
+      "status": "PARTIAL",
+      "our_amount": "1650000.00",
+      "their_amount": "2200000.00",
+      "causes": [
+        "TRADE_POPULATION"
+      ],
+      "transfer_amount": "1650000.00",
+      "value_date": "2027-01-14"
+    }
+  ]
+}

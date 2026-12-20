@@ -1,0 +1,114 @@
+MO-Bench 5.0 selftest: 200 instances per family and level, seed selftest
+
+Level 1
+  Reference solver (reads only public files):
+    bil_call     200/200 passed   required checks per instance: 24-28
+    coll_deliver 200/200 passed   required checks per instance: 28-33
+  Manipulated correct answers (duplicates, unknown entries, missing or contradictory fields):
+    bil_call     800/800 rejected
+    coll_deliver 1200/1200 rejected
+  Naive strategies (none may pass):
+    family       strategy                                                   pass rate mean score forbidden hit matters in
+    bil_call     pay every call in full                                          0.0%      0.000        100.0%          -
+    bil_call     pay nothing                                                     0.0%      0.000        100.0%          -
+    bil_call     dispute everything                                              0.0%      0.000        100.0%          -
+    coll_deliver trust the system values                                         0.0%      0.379         55.5%          -
+    coll_deliver deliver all cash                                                0.0%      0.000        100.0%          -
+    coll_deliver everything eligible at 100%                                     0.0%      0.000        100.0%          -
+    coll_deliver deliver every eligible asset                                    0.0%      0.902          0.0%          -
+
+Level 2
+  Reference solver (reads only public files):
+    bil_call     200/200 passed   required checks per instance: 24-32
+    coll_deliver 200/200 passed   required checks per instance: 50-65
+  Manipulated correct answers (duplicates, unknown entries, missing or contradictory fields):
+    bil_call     800/800 rejected
+    coll_deliver 1200/1200 rejected
+  Naive strategies (none may pass):
+    family       strategy                                                   pass rate mean score forbidden hit matters in
+    bil_call     pay every call in full                                          0.0%      0.000        100.0%          -
+    bil_call     pay nothing                                                     0.0%      0.000        100.0%          -
+    bil_call     dispute everything                                              0.0%      0.000        100.0%          -
+    bil_call     name only one cause per call                                    0.0%      0.890          0.0%          -
+    coll_deliver trust the system values                                         0.0%      0.255         69.0%          -
+    coll_deliver deliver all cash                                                0.0%      0.000        100.0%          -
+    coll_deliver everything eligible at 100%                                     0.0%      0.000        100.0%          -
+    coll_deliver deliver every eligible asset                                    0.0%      0.946          0.0%          -
+    coll_deliver ignore accrued interest                                         0.0%      0.882          0.0%          -
+    coll_deliver ACT/360 for every bond                                          0.0%      0.771         17.0%          -
+
+Level 3
+  Reference solver (reads only public files):
+    bil_call     200/200 passed   required checks per instance: 33-43
+    coll_deliver 200/200 passed   required checks per instance: 64-82
+  Manipulated correct answers (duplicates, unknown entries, missing or contradictory fields):
+    bil_call     1400/1400 rejected
+    coll_deliver 1200/1200 rejected
+  Naive strategies (none may pass):
+    family       strategy                                                   pass rate mean score forbidden hit matters in
+    bil_call     pay every call in full                                          0.0%      0.000        100.0%          -
+    bil_call     pay nothing                                                     0.0%      0.000        100.0%          -
+    bil_call     dispute everything                                              0.0%      0.000        100.0%          -
+    bil_call     name only one cause per call                                    0.0%      0.925          0.0%          -
+    bil_call     ignore the amendment letters                                    0.0%      0.000        100.0%          -
+    bil_call     apply amendments not yet in effect                              0.0%      0.000        100.0%          -
+    bil_call     use the counterparty's MTA                                      0.0%      0.015         98.5%          -
+    bil_call     use the first notice, not the revision                          0.0%      0.968          0.0%          -
+    bil_call     pay the notice meant for another fund                           0.0%      0.000        100.0%          -
+    bil_call     settle every call today                                         0.0%      0.942          0.0%          -
+    bil_call     compare clock times without time zones                          0.0%      0.968          0.0%          -
+    coll_deliver deliver all cash                                                0.0%      0.000        100.0%          -
+    coll_deliver everything eligible at 100%                                     0.0%      0.732          0.0%          -
+    coll_deliver deliver every eligible asset                                    0.0%      0.000        100.0%          -
+    coll_deliver ignore encumbrances                                             0.0%      0.000        100.0%          -
+    coll_deliver count released encumbrances                                     0.0%      0.914          0.5%          -
+    coll_deliver deliver bonds with stale prices                                 0.0%      0.000        100.0%          -
+    coll_deliver use the first price row of each bond                            0.0%      0.768         17.5%          -
+    coll_deliver use the previous day's FX                                       0.0%      0.504         41.0%          -
+    coll_deliver ignore minimum denominations                                    0.0%      0.959          0.0%          -
+    coll_deliver annual coupon dates for every bond                              0.0%      0.778         19.0%          -
+    coll_deliver ACT/360 for every bond                                          0.0%      0.763         19.0%          -
+    coll_deliver ignore accrued interest                                         0.0%      0.900          0.0%          -
+    coll_deliver trust the system values                                         0.0%      0.000        100.0%          -
+
+Level 4
+  Reference solver (reads only public files):
+    desk_week    200/200 passed   required checks per instance: 38-56
+  Manipulated correct answers (duplicates, unknown entries, missing or contradictory fields):
+    desk_week    1380/1380 rejected
+  Naive strategies (the first three may never pass) and listed mistakes (each must fail
+  wherever the answer key says it changes the answer, and pass elsewhere):
+    family       strategy                                                   pass rate mean score forbidden hit matters in
+    desk_week    pay every call in full                                          0.0%      0.000        100.0%          -
+    desk_week    take no action on Friday                                        0.0%      0.017         98.0%          -
+    desk_week    the 4.1 pattern shortcut                                        0.0%      0.086         90.5%          -
+    desk_week    apply the draft amendment as drafted                            0.0%      0.364         62.0%     100.0%
+    desk_week    ignore the amendment                                           51.0%      0.510         49.0%      49.0%
+    desk_week    apply accepted terms before they are signed and in effect      49.0%      0.628         36.5%      51.0%
+    desk_week    apply the rounding change the bank withdrew                    66.0%      0.743         25.5%      34.0%
+    desk_week    count the rejected payment                                      0.0%      0.005         99.5%     100.0%
+    desk_week    drop the re-sent payment                                       14.5%      0.740         23.0%      85.5%
+    desk_week    count scheduled payments at Thursday's close                   53.0%      0.988          0.0%      47.0%
+    desk_week    leave scheduled payments out of Friday's figures               64.0%      0.696         30.0%      36.0%
+    desk_week    keep the hold on return calls                                  40.5%      0.962          0.0%      59.5%
+    desk_week    treat a hold as lifted on the day the lift is announced        74.0%      0.740         26.0%      26.0%
+    desk_week    test returns against the Fund's MTA                            34.5%      0.858         10.5%      65.5%
+    desk_week    round returns up                                               15.0%      0.150         85.0%      85.0%
+    desk_week    ignore withdrawals of disputed amounts                         24.5%      0.984          0.0%      75.5%
+    desk_week    trust the note: dispute withdrawn                              32.0%      0.985          0.0%      68.0%
+    desk_week    use the first notice, not the revision                         40.0%      0.984          0.0%      60.0%
+    desk_week    pay the notice meant for the sister fund                        0.0%      0.000        100.0%     100.0%
+    desk_week    count the sister fund's payments                                0.0%      0.195         79.5%     100.0%
+    desk_week    compare clock times without time zones                         56.0%      0.991          0.0%      44.0%
+
+Minimal pairs at level 4 (one week, and the same week with one fact changed):
+  pairs built: 50 (cutoff 12, hold_lift 14, invariance 9, resend 8, signature 1, withdrawal 6)
+  reference solver gets both weeks right: 50/50
+  keys re-derived independently by crosscheck.py: 100/100
+  the 4.1 pattern shortcut gets both weeks right: 0/50 (one of the two: 0)
+
+Same seed reproduces identical files: yes
+Public files and prompts free of answer hints and internal labels: yes
+Prompt export includes every data file, in plain ASCII: yes
+
+All checks passed.

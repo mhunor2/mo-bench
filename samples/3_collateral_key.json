@@ -1,0 +1,171 @@
+{
+  "instance_id": "m958354",
+  "task_type": "coll_deliver",
+  "seed": "sample:L3:1",
+  "version": "5.0",
+  "level": 3,
+  "business_date": "2027-04-02",
+  "base_ccy": "EUR",
+  "amount": "23960000",
+  "assets": [
+    {
+      "asset_ref": "BND-718",
+      "eligible": false,
+      "valuation_pct": 0,
+      "available": "27250000",
+      "value": "0.00",
+      "stale": false,
+      "unit_value": ""
+    },
+    {
+      "asset_ref": "CSH-463",
+      "eligible": false,
+      "valuation_pct": 0,
+      "available": "189394292.04",
+      "value": "0.00",
+      "stale": false,
+      "unit_value": ""
+    },
+    {
+      "asset_ref": "CSH-201",
+      "eligible": true,
+      "valuation_pct": 100,
+      "available": "8386000.00",
+      "value": "8386000.00",
+      "stale": false,
+      "unit_value": "1"
+    },
+    {
+      "asset_ref": "CSH-444",
+      "eligible": true,
+      "valuation_pct": 92,
+      "available": "2359532.88",
+      "value": "1983888.00",
+      "stale": false,
+      "unit_value": "0.8407969292633887771888137452"
+    },
+    {
+      "asset_ref": "BND-681",
+      "eligible": false,
+      "valuation_pct": 0,
+      "available": "21940000",
+      "value": "0.00",
+      "stale": false,
+      "unit_value": ""
+    },
+    {
+      "asset_ref": "BND-716",
+      "eligible": false,
+      "valuation_pct": 0,
+      "available": "25100000",
+      "value": "0.00",
+      "stale": false,
+      "unit_value": ""
+    },
+    {
+      "asset_ref": "BND-906",
+      "eligible": false,
+      "valuation_pct": 0,
+      "available": "16200000",
+      "value": "0.00",
+      "stale": false,
+      "unit_value": ""
+    },
+    {
+      "asset_ref": "BND-208",
+      "eligible": true,
+      "valuation_pct": 99,
+      "available": "18060000",
+      "value": "18419616.14",
+      "stale": true,
+      "unit_value": "1.0199123"
+    },
+    {
+      "asset_ref": "BND-568",
+      "eligible": true,
+      "valuation_pct": 98,
+      "available": "21040000",
+      "value": "18368836.51",
+      "stale": false,
+      "unit_value": "0.8730435604906679664493592478"
+    },
+    {
+      "asset_ref": "BND-417",
+      "eligible": true,
+      "valuation_pct": 96,
+      "available": "4453000",
+      "value": "4119660.68",
+      "stale": false,
+      "unit_value": "0.9251427526960336318771705356"
+    },
+    {
+      "asset_ref": "BND-515",
+      "eligible": true,
+      "valuation_pct": 99,
+      "available": "136000",
+      "value": "161767.79",
+      "stale": false,
+      "unit_value": "1.189469066788521294096143301"
+    },
+    {
+      "asset_ref": "BND-592",
+      "eligible": true,
+      "valuation_pct": 98,
+      "available": "27040000",
+      "value": "25590012.45",
+      "stale": false,
+      "unit_value": "0.9463762"
+    },
+    {
+      "asset_ref": "BND-715",
+      "eligible": true,
+      "valuation_pct": 93,
+      "available": "26790000",
+      "value": "22581480.01",
+      "stale": false,
+      "unit_value": "0.8429070553829281666971303235"
+    },
+    {
+      "asset_ref": "CSH-334",
+      "eligible": true,
+      "valuation_pct": 92,
+      "available": "1605000.33",
+      "value": "1745821.43",
+      "stale": false,
+      "unit_value": "1.087738987388046061049168342"
+    },
+    {
+      "asset_ref": "BND-231",
+      "eligible": true,
+      "valuation_pct": 96,
+      "available": "9051000",
+      "value": "8423733.11",
+      "stale": false,
+      "unit_value": "0.9306963991957594589654542131"
+    }
+  ],
+  "system_overstatement": "9750002.08",
+  "delivery": [
+    {
+      "asset_ref": "CSH-201",
+      "quantity": "8386000.00",
+      "value": "8386000.00"
+    },
+    {
+      "asset_ref": "CSH-444",
+      "quantity": "2359532.88",
+      "value": "1983888.00"
+    },
+    {
+      "asset_ref": "CSH-334",
+      "quantity": "1605000.33",
+      "value": "1745821.43"
+    },
+    {
+      "asset_ref": "BND-568",
+      "quantity": "13567000",
+      "value": "11844581.99"
+    }
+  ],
+  "delivered_value": "23960291.42"
+}

@@ -1,0 +1,63 @@
+{
+  "instance_id": "m62b9e6",
+  "task_type": "bil_call",
+  "seed": "sample:0",
+  "version": "5.0",
+  "business_date": "2027-10-22",
+  "calls": [
+    {
+      "counterparty": "CP-D",
+      "ccy": "USD",
+      "our_amount": "0.00",
+      "their_amount": "1760000.00",
+      "status": "DISPUTED",
+      "cause": "TRADE_POPULATION",
+      "transfer_amount": "0.00"
+    },
+    {
+      "counterparty": "CP-H",
+      "ccy": "USD",
+      "our_amount": "590000.00",
+      "their_amount": "590000.00",
+      "status": "AGREED",
+      "cause": "NONE",
+      "transfer_amount": "590000.00"
+    },
+    {
+      "counterparty": "CP-J",
+      "ccy": "USD",
+      "our_amount": "1060000.00",
+      "their_amount": "2600000.00",
+      "status": "PARTIAL",
+      "cause": "PRICE_DIFFERENCE",
+      "transfer_amount": "1060000.00"
+    },
+    {
+      "counterparty": "CP-K",
+      "ccy": "EUR",
+      "our_amount": "950000.00",
+      "their_amount": "2070000.00",
+      "status": "PARTIAL",
+      "cause": "VALUATION_DATE",
+      "transfer_amount": "950000.00"
+    },
+    {
+      "counterparty": "CP-M",
+      "ccy": "EUR",
+      "our_amount": "360000.00",
+      "their_amount": "400000.00",
+      "status": "PARTIAL",
+      "cause": "ROUNDING",
+      "transfer_amount": "360000.00"
+    },
+    {
+      "counterparty": "CP-P",
+      "ccy": "EUR",
+      "our_amount": "0.00",
+      "their_amount": "1550000.00",
+      "status": "DISPUTED",
+      "cause": "COLLATERAL_BALANCE",
+      "transfer_amount": "0.00"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "instance_id": "m537338",
+  "task_type": "coll_deliver",
+  "seed": "sample:1",
+  "version": "5.0",
+  "business_date": "2027-05-28",
+  "base_ccy": "USD",
+  "amount": "4610000",
+  "assets": [
+    {
+      "asset_ref": "CSH-333",
+      "eligible": false,
+      "valuation_pct": 0,
+      "value": "0.00",
+      "unit_value": ""
+    },
+    {
+      "asset_ref": "BND-918",
+      "eligible": true,
+      "valuation_pct": 99,
+      "value": "12325779.30",
+      "unit_value": "1.01697849"
+    },
+    {
+      "asset_ref": "BND-911",
+      "eligible": false,
+      "valuation_pct": 0,
+      "value": "0.00",
+      "unit_value": ""
+    },
+    {
+      "asset_ref": "BND-316",
+      "eligible": true,
+      "valuation_pct": 93,
+      "value": "18099409.84",
+      "unit_value": "0.953604312144"
+    },
+    {
+      "asset_ref": "BND-955",
+      "eligible": true,
+      "valuation_pct": 98,
+      "value": "30496535.54",
+      "unit_value": "1.078759658368"
+    },
+    {
+      "asset_ref": "BND-517",
+      "eligible": false,
+      "valuation_pct": 0,
+      "value": "0.00",
+      "unit_value": ""
+    },
+    {
+      "asset_ref": "CSH-148",
+      "eligible": true,
+      "valuation_pct": 92,
+      "value": "169648.00",
+      "unit_value": "1.017152"
+    },
+    {
+      "asset_ref": "CSH-998",
+      "eligible": true,
+      "valuation_pct": 100,
+      "value": "2766000.00",
+      "unit_value": "1"
+    }
+  ],
+  "system_overstatement": "-12046248.04",
+  "delivery": [
+    {
+      "asset_ref": "CSH-998",
+      "quantity": "2766000.00",
+      "value": "2766000.00"
+    },
+    {
+      "asset_ref": "CSH-148",
+      "quantity": "166787.26",
+      "value": "169648.00"
+    },
+    {
+      "asset_ref": "BND-918",
+      "quantity": "1650000",
+      "value": "1678014.51"
+    }
+  ],
+  "delivered_value": "4613662.51"
+}

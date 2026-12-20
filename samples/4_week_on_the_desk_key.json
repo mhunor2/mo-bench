@@ -1,0 +1,121 @@
+{
+  "instance_id": "m851fc2",
+  "task_type": "desk_week",
+  "seed": "sample:L4:0",
+  "version": "5.0",
+  "level": 4,
+  "week": [
+    "2026-01-26",
+    "2026-01-27",
+    "2026-01-28",
+    "2026-01-29",
+    "2026-01-30"
+  ],
+  "agreements": [
+    {
+      "agreement": "CSA-2523",
+      "counterparty": "CP-P Bank AG",
+      "mta_fund": "100000.00",
+      "mta_counterparty": "250000.00",
+      "rounding": "10000.00",
+      "posted_thursday_close": "9580000.00",
+      "open_dispute": "0.00",
+      "friday_call": "AGREED",
+      "friday_action": "DELIVER",
+      "friday_amount": "850000.00",
+      "friday_value_date": "2026-02-02"
+    },
+    {
+      "agreement": "CSA-2623",
+      "counterparty": "CP-E Securities LLC",
+      "mta_fund": "400000.00",
+      "mta_counterparty": "400000.00",
+      "rounding": "10000.00",
+      "posted_thursday_close": "4300000.00",
+      "open_dispute": "600000.00",
+      "friday_call": "PARTIAL",
+      "friday_action": "DELIVER",
+      "friday_amount": "890000.00",
+      "friday_value_date": "2026-02-02"
+    },
+    {
+      "agreement": "CSA-5579",
+      "counterparty": "CP-D Banque SA",
+      "mta_fund": "250000.00",
+      "mta_counterparty": "50000.00",
+      "rounding": "50000.00",
+      "posted_thursday_close": "7730000.00",
+      "open_dispute": "0.00",
+      "friday_call": "AGREED",
+      "friday_action": "DELIVER",
+      "friday_amount": "450000.00",
+      "friday_value_date": "2026-01-30"
+    },
+    {
+      "agreement": "CSA-6881",
+      "counterparty": "CP-K Banque SA",
+      "mta_fund": "100000.00",
+      "mta_counterparty": "100000.00",
+      "rounding": "50000.00",
+      "posted_thursday_close": "5730000.00",
+      "open_dispute": "0.00",
+      "friday_call": "NO_CALL",
+      "friday_action": "RECALL",
+      "friday_amount": "700000.00",
+      "friday_value_date": "2026-01-30"
+    },
+    {
+      "agreement": "CSA-7680",
+      "counterparty": "CP-N Banque SA",
+      "mta_fund": "250000.00",
+      "mta_counterparty": "100000.00",
+      "rounding": "10000.00",
+      "posted_thursday_close": "4750000.00",
+      "open_dispute": "0.00",
+      "friday_call": "NO_CALL",
+      "friday_action": "RECALL",
+      "friday_amount": "210000.00",
+      "friday_value_date": "2026-01-30"
+    }
+  ],
+  "rejected": [
+    "CSA-6957"
+  ],
+  "strands": {
+    "CSA-2523": "routine",
+    "CSA-2623": "dispute",
+    "CSA-5579": "amendment",
+    "CSA-6881": "rejected payment",
+    "CSA-7680": "return hold"
+  },
+  "variants": {
+    "dispute_wed": "none",
+    "dispute_thu": "open",
+    "dispute_fri": "due",
+    "dispute_rev": "single",
+    "rev_time": "after",
+    "note_right": false,
+    "fail_resend": "wed",
+    "fail_fri": "return",
+    "hold": "fri",
+    "amend_signed": true,
+    "amend_eff": "thu",
+    "amend_thu": "none",
+    "amend_fri_call": true,
+    "rounding_kept": false,
+    "quiet": 1
+  },
+  "mistakes_that_matter": [
+    "draft_terms",
+    "old_terms",
+    "withdrawn_rounding",
+    "count_rejected",
+    "skip_resend",
+    "hold_active",
+    "fund_mta_returns",
+    "round_up_returns",
+    "dispute_closed",
+    "accept_misaddressed",
+    "sister_fund"
+  ]
+}
