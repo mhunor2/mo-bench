@@ -1,0 +1,44 @@
+name: checks
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  checks:
+    runs-on: ubuntu-24.04
+    strategy:
+      matrix:
+        python-version: ["3.9", "3.13"]
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Selftest at all four levels (solvability, manipulated answers, naive strategies, minimal pairs, determinism, leaks)
+        run: python mo_bench.py selftest --n 200
+      - name: Independent cross-check of 2,000 level 1 answer keys
+        run: |
+          python mo_bench.py generate --out runs/ci --n 2000 --seed ci
+          python crosscheck.py runs/ci
+      - name: Independent cross-check of 2,000 level 2 answer keys
+        run: |
+          python mo_bench.py generate --out runs/ci2 --n 2000 --seed ci --level 2
+          python crosscheck.py runs/ci2
+      - name: Independent cross-check of 2,000 level 3 answer keys
+        run: |
+          python mo_bench.py generate --out runs/ci3 --n 2000 --seed ci --level 3
+          python crosscheck.py runs/ci3
+      - name: Independent cross-check of 1,000 level 4 answer keys
+        run: |
+          python mo_bench.py generate --out runs/ci4 --n 1000 --seed ci --level 4
+          python crosscheck.py runs/ci4
+      - name: Independent cross-check of 200 minimal pairs (400 level 4 keys)
+        run: |
+          python mo_bench.py generate --out runs/cipairs --n 200 --seed ci --level 4 --pairs
+          python crosscheck.py runs/cipairs
+      - name: Committed samples are reproducible byte for byte
+        run: |
+          python mo_bench.py samples --out runs/samples
+          diff -r runs/samples samples
