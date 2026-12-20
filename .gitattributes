@@ -1,0 +1,2 @@
+# Keep LF line endings everywhere, so the committed samples stay byte-identical to the generator's output
+* text=auto eol=lf
