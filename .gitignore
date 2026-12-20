@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+
+# Generated sets, prompts and model answers stay on your machine: anyone holding an answer key
+# can score a set themselves, and a set that has been shared is no longer held out.
+/runs/
+/prompts/
+/prompts*/
+/answers/
+/answers*/
+/pilot*/
+/answer.md
+
+# Never commit answer keys of your own sets (the samples' keys live in samples/ on purpose)
+private/
